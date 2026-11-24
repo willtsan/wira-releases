@@ -77,7 +77,7 @@ Frontends like **ES-DE**, **Daijisho** or **Beacon** can start a game directly w
 
 - **Data URI:** instead of the `rom` extra, the path can be the Intent's data URI (`-d /path/rom.sfc` or `file:///path/rom.sfc`).
 - **`core` extra:** case-insensitive. Any extension a system opens also works (`sfc`, `smc`, `gen`, `ngc` and so on). If it's missing, unknown, or shared by two systems (`bin`, `chd`, `cue`), the system is detected from the ROM.
-- **Disc games:** Saturn (and, in the beta, PlayStation and PC Engine CD-ROM²) are detected from the disc, so leave `core` out. Point `rom` at the `.chd` or `.cue`.
+- **Disc games:** the system is detected from the disc, so leave `core` out. Point `rom` at the `.chd` or `.cue`.
 - **Real paths only:** `content://` URIs aren't supported. Grant Wirá "All files access" once, from the app or Android settings.
 - **While a game is running:** a new launch replaces the current game instead of opening a second copy of the app.
 - **Exit:** choosing Exit in the game menu closes Wirá and returns to the frontend.
