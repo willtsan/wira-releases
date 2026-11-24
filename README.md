@@ -18,7 +18,7 @@
 [![X](https://img.shields.io/badge/X-@wiraemulator-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/wiraemulator)
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/willtsan)
 
-[**🌐 Website**](https://willtsan.github.io/wira-site/) · [**⬇️ Download**](https://github.com/willtsan/wira-releases/releases/latest) · [**🎮 Compatibility**](https://willtsan.github.io/wira-site/compatibility/) · [**🐛 Report a bug**](https://github.com/willtsan/wira-releases/issues) · [**💬 Discord**](https://discord.gg/7HGbFRed7X)
+[**🌐 Website**](https://willtsan.github.io/wira-site/) · [**⬇️ Download**](https://github.com/willtsan/wira-releases/releases/latest) · [**🐛 Report a bug**](https://github.com/willtsan/wira-releases/issues) · [**💬 Discord**](https://discord.gg/7HGbFRed7X)
 
 </div>
 
@@ -26,21 +26,18 @@
 
 ## ✨ What is Wirá?
 
-Wirá plays your favorite classic consoles in one app, with one library. Every emulation core is written from scratch in Dart, so there are no libretro cores. It runs on **Android** for now, other platforms will come later.
+Wirá plays your favorite classic consoles in one app, with one library. Every emulation core is written from scratch, with no libretro cores.
 
-This repository hosts the **release builds**. Everything else lives on the **[website](https://willtsan.github.io/wira-site/)** ([em português](https://willtsan.github.io/wira-site/pt-br/)):
-
-| | |
-|---|---|
-| 🎮 **[Systems](https://willtsan.github.io/wira-site/systems/)** | Every system Wirá emulates: file types, BIOS needs and what each core supports |
-| ✅ **[Compatibility](https://willtsan.github.io/wira-site/compatibility/)** | How games run, system by system. Played something? [Report a game](https://github.com/willtsan/wira-releases/issues/new?template=compat.yml&title=%5BCompat%5D%20) |
-| ⬇️ **[Download](https://willtsan.github.io/wira-site/download/)** | The latest build with its checksum, every release, and how to join Wirá Beta |
-| 📰 **[News](https://willtsan.github.io/wira-site/news/)** | Release notes and announcements |
+This repository hosts the **release builds**. Systems, compatibility, downloads, news and everything else live on the **[website](https://willtsan.github.io/wira-site/)** ([em português](https://willtsan.github.io/wira-site/pt-br/)).
 
 <table>
 <tr>
-<td width="50%"><img src="screenshot0.jpeg" alt="Welcome screen: continue playing, recent games and your stats"><br><sub>Welcome screen: continue playing, recent games and your stats</sub></td>
-<td width="50%"><img src="screenshot1.jpeg" alt="Library lanes: Playing, Up next, Random picks and more"><br><sub>Library lanes: Playing, Up next, Random picks and more</sub></td>
+<td width="50%"><img src="screenshot0.jpeg" alt="Home: recently played, library, search and your stats"><br><sub>Home: recently played, library, search and your stats</sub></td>
+<td width="50%"><img src="screenshot1.jpeg" alt="Library carousel with box art, filters and system tabs"><br><sub>Library carousel with box art, filters and system tabs</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshot6.jpeg" alt="Achievements: progress per game and each unlock"><br><sub>Achievements: progress per game and each unlock</sub></td>
+<td width="50%"><img src="screenshot4.jpeg" alt="In-game menu: save slots, speed and quick settings"><br><sub>In-game menu: save slots, speed and quick settings</sub></td>
 </tr>
 </table>
 
@@ -49,11 +46,11 @@ More screenshots and the full feature list are on the [website](https://willtsan
 ## 📦 Installation
 
 1. Open the [latest release](https://github.com/willtsan/wira-releases/releases/latest).
-2. Download the `.apk` (Android 7 or later, 64-bit ARM: practically every phone and handheld of the last years).
+2. Download the build for your device. Requirements are listed on the [website](https://willtsan.github.io/wira-site/).
 3. Install it, open Wirá, and point it to your ROMs folder.
 
 > [!IMPORTANT]
-> Wirá does **not** include any ROMs or BIOS files. Please use your own legally obtained copies. Each system's page on the [website](https://willtsan.github.io/wira-site/systems/) says which BIOS it needs, if any. Add BIOS files with **Import BIOS** in Wirá's system settings, or put them in its `bios` folder.
+> Wirá does **not** include any ROMs or BIOS files. Please use your own legally obtained copies. The [website](https://willtsan.github.io/wira-site/) says which BIOS each system needs, if any. Add BIOS files with **Import BIOS** in Wirá's system settings, or put them in its `bios` folder.
 
 ## 🧪 Wirá Beta
 
@@ -62,7 +59,7 @@ The standard Wirá is free, and it will stay free. New features land first in **
 > [!NOTE]
 > **Everything in the beta comes to the standard version.** Patreon pays for test devices, servers and development time; it doesn't lock features away.
 
-**[See what's in the beta right now](https://willtsan.github.io/wira-site/download/#beta-features)**: PlayStation, PC Engine CD-ROM² and N64 on Vulkan. The same page explains [how to join](https://willtsan.github.io/wira-site/download/#beta).
+**[See what's in the beta right now](https://willtsan.github.io/wira-site/)**, and how to join.
 
 ## 🚀 Launching from other apps (Android)
 
@@ -123,7 +120,7 @@ Other frontends: use the same am start arguments. Pass the ROM's file path, not 
 
 ## 💬 Feedback
 
-- **A game runs well or badly?** [Report it](https://github.com/willtsan/wira-releases/issues/new?template=compat.yml&title=%5BCompat%5D%20) for the [compatibility list](https://willtsan.github.io/wira-site/compatibility/).
+- **A game runs well or badly?** [Report it](https://github.com/willtsan/wira-releases/issues/new?template=compat.yml&title=%5BCompat%5D%20) for the compatibility list on the [website](https://willtsan.github.io/wira-site/).
 - **Found a bug?** [Open an issue](https://github.com/willtsan/wira-releases/issues) with the system, the game and what you expected to happen.
 - **Just want to chat?** Come to [Discord](https://discord.gg/7HGbFRed7X), where beta news and requests happen too.
 
