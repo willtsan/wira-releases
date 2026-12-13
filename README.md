@@ -33,7 +33,11 @@ This repository hosts the **release builds**. Systems, compatibility, downloads,
 <table>
 <tr>
 <td width="50%"><img src="screenshot0.jpeg" alt="Home: recently played, library, search and your stats"><br><sub>Home: recently played, library, search and your stats</sub></td>
-<td width="50%"><img src="screenshot1.jpeg" alt="Library carousel with box art, filters and system tabs"><br><sub>Library carousel with box art, filters and system tabs</sub></td>
+<td width="50%"><img src="screenshot1.jpeg" alt="Library mosaic: every game, grouped by system"><br><sub>Library mosaic: every game, grouped by system</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshot7.jpeg" alt="Zoomed into the mosaic: box art up close, play or open details"><br><sub>Zoomed into the mosaic: box art up close, play or open details</sub></td>
+<td width="50%"><img src="screenshot3.jpeg" alt="Find: search by title, with up next and recently played"><br><sub>Find: search by title, with up next and recently played</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="screenshot6.jpeg" alt="Achievements: progress per game and each unlock"><br><sub>Achievements: progress per game and each unlock</sub></td>
