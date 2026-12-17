@@ -24,6 +24,8 @@ body:
         - PC Engine / TurboGrafx-16
         - Sega Saturn
         - PlayStation
+        - PlayStation 2
+        - Sega Dreamcast
     validations:
       required: true
   - type: input
